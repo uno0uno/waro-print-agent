@@ -1,0 +1,22 @@
+{
+  "name": "@waro/print-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local thermal POS print agent for WARO Colombia.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@types/node": "^20.14.12",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  },
+  "devDependencies": {}
+}
